@@ -24,3 +24,14 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.btn-primary {
+  @apply rounded-xl px-4 py-2.5 text-sm font-medium
+    bg-white/10 text-zinc-100
+    ring-1 ring-white/15
+    transition
+    hover:bg-white/20 hover:ring-white/30
+    focus:outline-none focus:ring-2 focus:ring-blue-500/60
+    active:scale-[0.98];
+}
+
