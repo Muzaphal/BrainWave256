@@ -20,11 +20,11 @@ export default async function DashboardPage() {
     <main className="relative min-h-screen bg-[radial-gradient(60%_80%_at_50%_0%,#0b1220_0%,#0a0a0b_60%,#060607_100%)] text-zinc-100">
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,rgba(255,255,255,0.04),transparent_20%),linear-gradient(to_right,rgba(255,255,255,0.03),transparent_20%)] [mask-image:radial-gradient(ellipse_at_center,black_60%,transparent_100%)]" />
 
-      <section className="relative mx-auto max-w-5xl p-6">
-        <header className="flex flex-col gap-2 pb-6 sm:flex-row sm:items-end sm:justify-between">
+      <section className="relative mx-auto max-w-3xl px-4 py-6">
+        <header className="flex flex-col items-center text-center gap-3 pb-6">
           <div>
             <h1 className="text-2xl font-semibold tracking-tight">Your Notes</h1>
-            <p className="text-sm text-zinc-400">
+            <p className="text-sm text-zinc-400 p-2">
               Signed in as <span className="text-zinc-200">{user.email}</span>
             </p>
             <LogoutButton />

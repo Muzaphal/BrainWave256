@@ -3,6 +3,7 @@ import { login } from '../(auth)/actions';
 
 import { redirectIfAuthenticated } from '@/utils/redirectIfAuthenticated';
 import SubmitButton from '../_components/SubmitButton';
+import PasswordInput from '../_components/PasswordInput';
 
 export default async function LoginPage() {
   await redirectIfAuthenticated()
@@ -26,12 +27,7 @@ export default async function LoginPage() {
                   className="w-full rounded-xl bg-zinc-900/70 px-3 py-2.5 text-zinc-100 outline-none ring-1 ring-white/10 transition focus:ring-2 focus:ring-blue-500/60 placeholder:text-zinc-500" />
               </div>
 
-              <div className="space-y-2">
-                <label htmlFor="password" className="block text-sm text-zinc-300">Password</label>
-                <input id="password" name="password" type="password" autoComplete="current-password" required
-                  placeholder="••••••••"
-                  className="w-full rounded-xl bg-zinc-900/70 px-3 py-2.5 text-zinc-100 outline-none ring-1 ring-white/10 transition focus:ring-2 focus:ring-blue-500/60 placeholder:text-zinc-500" />
-              </div>
+              <PasswordInput />
 
               <div className="pt-2">
                 <SubmitButton pendingText="Signing in…">Sign in</SubmitButton>
